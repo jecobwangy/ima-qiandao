@@ -2,7 +2,7 @@ name: ima 每日签到
 
 on:
   schedule:
-    - cron: '37 19 * * *'
+    - cron: '37 8 * * *'
   workflow_dispatch:
 
 permissions:
